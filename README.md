@@ -616,6 +616,7 @@ Most open source lists are either too narrow (only self-hosted) or too messy (no
 | [**PyGWalker**](https://github.com/Kanaries/pygwalker) | Turn pandas dataframe into a Tableau-like UI | [![Stars](https://img.shields.io/github/stars/Kanaries/pygwalker?style=flat-square&color=f4c542)](https://github.com/Kanaries/pygwalker) |
 | [**Recharts**](https://github.com/recharts/recharts) | Composable charting library built on React and D3 | [![Stars](https://img.shields.io/github/stars/recharts/recharts?style=flat-square&color=f4c542)](https://github.com/recharts/recharts) |
 | [**Redash**](https://github.com/getredash/redash) | Connect and query any data source, build dashboards | [![Stars](https://img.shields.io/github/stars/getredash/redash?style=flat-square&color=f4c542)](https://github.com/getredash/redash) |
+| [**Unique Interface**](https://github.com/uniqueopensource/unique-interface) | Build browser apps from Python functions for file review and data workflows | [![Stars](https://img.shields.io/github/stars/uniqueopensource/unique-interface?style=flat-square&color=f4c542)](https://github.com/uniqueopensource/unique-interface) |
 
 **[⬆ Back to top](#-table-of-contents)**
 
