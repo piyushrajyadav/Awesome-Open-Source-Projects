@@ -627,6 +627,7 @@ Most open source lists are either too narrow (only self-hosted) or too messy (no
 
 | Project | Description | Stars |
 |---------|-------------|-------|
+| [**Atlas Care Core**](https://github.com/AI-Labz-AI/atlas-care-core) | Read-only macOS CLI that explains CPU, memory pressure, swap and storage when a Mac feels slow | [![Stars](https://img.shields.io/github/stars/AI-Labz-AI/atlas-care-core?style=flat-square&color=f4c542)](https://github.com/AI-Labz-AI/atlas-care-core) |
 | [**Atuin**](https://github.com/atuinsh/atuin) | Magical shell history synced across machines | [![Stars](https://img.shields.io/github/stars/atuinsh/atuin?style=flat-square&color=f4c542)](https://github.com/atuinsh/atuin) |
 | [**bat**](https://github.com/sharkdp/bat) | A cat(1) clone with syntax highlighting and Git integration | [![Stars](https://img.shields.io/github/stars/sharkdp/bat?style=flat-square&color=f4c542)](https://github.com/sharkdp/bat) |
 | [**btop**](https://github.com/aristocratos/btop) | Resource monitor showing usage and stats | [![Stars](https://img.shields.io/github/stars/aristocratos/btop?style=flat-square&color=f4c542)](https://github.com/aristocratos/btop) |
