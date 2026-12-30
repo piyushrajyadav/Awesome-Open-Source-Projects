@@ -199,6 +199,7 @@ Most open source lists are either too narrow (only self-hosted) or too messy (no
 | [**Unsloth**](https://github.com/unslothai/unsloth) | Fine-tune LLMs faster with less memory | [![Stars](https://img.shields.io/github/stars/unslothai/unsloth?style=flat-square&color=f4c542)](https://github.com/unslothai/unsloth) |
 | [**vLLM**](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient LLM inference engine | [![Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=flat-square&color=f4c542)](https://github.com/vllm-project/vllm) |
 | [**Whisper**](https://github.com/openai/whisper) | OpenAI's general-purpose speech recognition model | [![Stars](https://img.shields.io/github/stars/openai/whisper?style=flat-square&color=f4c542)](https://github.com/openai/whisper) |
+| [**Alook**](https://github.com/alookai/alook) | Open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local coding agents (https://alook.ai) | Apache-2.0 |
 
 **[⬆ Back to top](#-table-of-contents)**
 
